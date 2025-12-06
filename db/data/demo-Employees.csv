@@ -1,0 +1,4 @@
+ID,name,email,department_ID,createdAt,createdBy,modifiedAt,modifiedBy
+E1,John Doe,john@corp.com,D1,2025-01-12T08:00:00Z,admin,2025-01-12T08:00:00Z,admin
+E2,Kohn Poe,kohn@corp.com,D2,2025-01-12T08:15:00Z,admin,2025-01-12T08:15:00Z,admin
+E3,Sohn Koe,sohn@corp.com,D3,2025-01-12T08:30:00Z,admin,2025-01-12T08:30:00Z,admin

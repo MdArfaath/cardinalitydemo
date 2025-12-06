@@ -1,0 +1,4 @@
+ID,name,createdAt,createdBy,modifiedAt,modifiedBy
+D1,Engineering,2025-01-10T10:00:00Z,admin,2025-01-10T10:00:00Z,admin
+D2,Science,2025-01-10T10:10:00Z,admin,2025-01-10T10:10:00Z,admin
+D3,Humanities,2025-01-10T10:20:00Z,admin,2025-01-10T10:20:00Z,admin
